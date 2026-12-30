@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VIMAS: Visual Mission Authoring System for Ground Control Station · 이현우</title>
+<meta name="description" content="원하는 모양을 그리면 VIMAS가 무인기가 따라갈 경로로 바꾸고, 전송하기 전에 경로가 제약을 충족하는지 확인합니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VIMAS: Visual Mission Authoring System for Ground Control Station · 이현우">
+<meta property="og:description" content="원하는 모양을 그리면 VIMAS가 무인기가 따라갈 경로로 바꾸고, 전송하기 전에 경로가 제약을 충족하는지 확인합니다.">
+<link rel="alternate" hreflang="en" href="../vimas.html">
+<link rel="alternate" hreflang="ko" href="../ko/vimas.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+<header><div class="wrap">
+<a href="index.html" class="brand" aria-label="이현우 홈"><svg viewBox="0 0 80 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round"><path d="M4 26C5 17 25 1 22 11C19 21 11 34 10 41M5 33C18 21 34 18 42 18M45 7C42 10 26 34 27 40C28 43 35 36 40 31M36 36C52 26 67 9 63 6C58 2 43 24 42 37C43 42 65 30 76 34"/></svg></a>
+<nav aria-label="주 메뉴"><a href="index.html">홈</a>
+<a href="research.html">연구</a>
+<a href="publications.html" aria-current="true">논문</a>
+<a href="projects.html">프로젝트</a>
+</nav>
+<div class="lang" role="group" aria-label="언어"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><a href="../vimas.html" lang="en" hreflang="en">EN</a><span aria-hidden="true" class="sep">/</span><span aria-current="true">한국어</span></div>
+</div></header>
+<main class="wrap" id="main">
+<article class="detail"><div class="trail"><a href="publications.html">논문</a><span aria-hidden="true">/</span><span>PlatCon 2026 · 영어 구두 발표</span></div><h1>VIMAS: Visual Mission Authoring System for Ground Control Station</h1><p class="lede">원하는 모양을 그리면 VIMAS가 무인기가 따라갈 경로로 바꾸고, 전송하기 전에 경로가 제약을 충족하는지 확인합니다.</p><p class="byline"><b>HyunWoo Lee</b>, JungWoo Yun, Ukjae Ryu</p><div class="source-links"><a href="https://github.com/stakewant/M-1-GCS" class="inline-link"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-3-15-4 18"/></svg>소스 코드</a>
+<a href="mailto:hyeons311@naver.com?subject=VIMAS%20paper%20request" class="inline-link"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><rect x="2" y="4.5" width="20" height="15" rx="2.2"/><path d="m3 6 9 7 9-7"/></svg>논문 요청</a></div>
+<h2>그림을 경로점으로 바꾸기</h2>
+<p>임무 편집 화면과 경로 처리, 전송 전 검사 기능을 구현하고 MAVLink와 연동했습니다. 지도에 그린 선, 이미지의 외곽선, 세 방향 스케치, 3차원 모델의 실루엣을 입력으로 받습니다.</p>
+<figure><a href="../assets/vimas-map.jpg"><img src="../assets/vimas-map.jpg" alt="지도 위에 빨간색 경로점이 이어진 편집 화면"></a><figcaption>지도에서 수정할 수 있는 경로점입니다. <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></figcaption></figure><p>중복 점을 제거하고 Ramer–Douglas–Peucker 알고리즘으로 윤곽선을 단순화한 뒤 경로를 다시 표본화합니다. 이후 동·북·상향 성분으로 표현한 지역 좌표를 지리 좌표로 변환합니다.</p>
+<figure><a href="../assets/vimas-sketch.jpg"><img src="../assets/vimas-sketch.jpg" alt="XY, XZ, YZ 세 방향 스케치를 동기화하는 VIMAS 화면"></a><figcaption>위·앞·옆 세 방향에서 하나의 3차원 경로를 설계합니다.</figcaption></figure><h2>전송 전 검사</h2>
+<p>경로점 수, 좌표, 고도, 경로 길이, 구간별 고도 차이와 상승각을 검사합니다. 조건을 어긴 경로는 전송 대기열에 넣지 않고 편집 단계에서 수정할 수 있게 했습니다.</p>
+<p>ArduPilot의 소프트웨어 기반 시뮬레이터(SITL)에서 검증했습니다. 실제 기체로는 비행하지 않았습니다. 홈의 경로 도식은 가상의 지형으로 원리를 표현한 그림입니다.</p>
+
+<div class="next"><a href="publications.html">논문 전체 보기</a><a href="research.html">연구 관심사</a></div></article>
+</main>
+<footer id="contact"><div class="wrap"><span>© 이현우</span><div><a href="mailto:hyeons311@naver.com">hyeons311@naver.com</a><a href="https://github.com/stakewant">GitHub</a></div></div></footer>
+</body></html>

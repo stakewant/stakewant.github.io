@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tracing cause and effect in written decisions · Hyunwoo Lee</title>
+<meta name="description" content="Two answers can mention the same facts and make different connections. I built a prototype to check which links in a causal explanation a writer makes explicit.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tracing cause and effect in written decisions · Hyunwoo Lee">
+<meta property="og:description" content="Two answers can mention the same facts and make different connections. I built a prototype to check which links in a causal explanation a writer makes explicit.">
+<link rel="alternate" hreflang="en" href="causal.html">
+<link rel="alternate" hreflang="ko" href="ko/causal.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a href="index.html" class="brand" aria-label="Hyunwoo Lee, home"><svg viewBox="0 0 80 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round"><path d="M4 26C5 17 25 1 22 11C19 21 11 34 10 41M5 33C18 21 34 18 42 18M45 7C42 10 26 34 27 40C28 43 35 36 40 31M36 36C52 26 67 9 63 6C58 2 43 24 42 37C43 42 65 30 76 34"/></svg></a>
+<nav aria-label="Main"><a href="index.html">Home</a>
+<a href="research.html">Research</a>
+<a href="publications.html">Publications</a>
+<a href="projects.html" aria-current="true">Projects</a>
+</nav>
+<div class="lang" role="group" aria-label="Language"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span aria-current="true">EN</span><span class="sep" aria-hidden="true">/</span><a href="ko/causal.html" hreflang="ko" lang="ko">한국어</a></div>
+</div></header>
+<main class="wrap" id="main">
+<article class="detail"><div class="trail"><a href="projects.html">Projects</a><span aria-hidden="true">/</span><span>RAISE follow-up · Prototype</span></div><h1>Tracing cause and effect in written decisions</h1><p class="lede">Two answers can mention the same facts and make different connections. I built a prototype to check which links in a causal explanation a writer makes explicit.</p><div class="source-links"><a href="https://github.com/stakewant/investment-causal-eval-engine" class="inline-link"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-3-15-4 18"/></svg>Prototype repository</a></div>
+<h2>An example from the semiconductor scenario</h2>
+<p>The prototype compares the relationships expressed in an answer with a graph built from information available at that turn. The examples below use high-bandwidth memory (HBM) demand and SK hynix’s exposure to that market.</p>
+<table><thead><tr><th scope="col">Example response</th><th scope="col">Pattern</th><th scope="col">Score</th></tr></thead><tbody><tr><td>Higher AI spending sustains HBM demand. Because HBM makes up part of SK hynix’s product mix, that demand could lift earnings.</td><td>Complete path</td><td>5.0</td></tr><tr><td>Higher AI spending should sustain HBM demand. I have not checked how exposed SK hynix is to that demand.</td><td>Partial path</td><td>2.5</td></tr><tr><td>AI spending growth, higher HBM demand, SK hynix’s HBM product mix, expected earnings growth.</td><td>List of facts</td><td>2.5</td></tr></tbody></table><h2>What these examples show</h2>
+<p>I used these three test cases to check the prototype’s behavior. The incomplete path and the list received the same score. A comparison with human raters is still needed to test whether that tie is appropriate.</p>
+<p>I also want to track whether people change their next decision after feedback. That requires a separate multi-turn evaluation.</p>
+
+<div class="next"><a href="projects.html">All projects</a><a href="raise.html">Original study · RAISE</a></div></article>
+</main>
+<footer id="contact"><div class="wrap"><span>© Hyunwoo Lee</span><div><a href="mailto:hyeons311@naver.com">hyeons311@naver.com</a><a href="https://github.com/stakewant">GitHub</a></div></div></footer>
+</body></html>

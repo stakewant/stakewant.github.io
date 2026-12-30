@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAISE: Rational-Aware Investment Scoring and Evaluation · Hyunwoo Lee</title>
+<meta name="description" content="A profitable trade can follow weak reasoning. We built RAISE to assess how people explain a choice using the information available when they made it.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RAISE: Rational-Aware Investment Scoring and Evaluation · Hyunwoo Lee">
+<meta property="og:description" content="A profitable trade can follow weak reasoning. We built RAISE to assess how people explain a choice using the information available when they made it.">
+<link rel="alternate" hreflang="en" href="raise.html">
+<link rel="alternate" hreflang="ko" href="ko/raise.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/criteria.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a href="index.html" class="brand" aria-label="Hyunwoo Lee, home"><svg viewBox="0 0 80 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round"><path d="M4 26C5 17 25 1 22 11C19 21 11 34 10 41M5 33C18 21 34 18 42 18M45 7C42 10 26 34 27 40C28 43 35 36 40 31M36 36C52 26 67 9 63 6C58 2 43 24 42 37C43 42 65 30 76 34"/></svg></a>
+<nav aria-label="Main"><a href="index.html">Home</a>
+<a href="research.html">Research</a>
+<a href="publications.html" aria-current="true">Publications</a>
+<a href="projects.html">Projects</a>
+</nav>
+<div class="lang" role="group" aria-label="Language"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span aria-current="true">EN</span><span class="sep" aria-hidden="true">/</span><a href="ko/raise.html" hreflang="ko" lang="ko">한국어</a></div>
+</div></header>
+<main class="wrap" id="main">
+<article class="detail"><div class="trail"><a href="publications.html">Publications</a><span aria-hidden="true">/</span><span>PlatCon 2026 · Best Paper Award</span></div><h1>RAISE: Rational-Aware Investment Scoring and Evaluation</h1><p class="lede">A profitable trade can follow weak reasoning. We built RAISE to assess how people explain a choice using the information available when they made it.</p><p class="byline"><b>HyunWoo Lee</b>, JungWoo Yun, HongKyung Kim, SungJun Joo, HyunWoo Cho, Jabin Yun, Chae Whan Lim</p><div class="source-links"><a href="https://github.com/stakewant/investment-eval-research" class="inline-link"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-3-15-4 18"/></svg>Early prototype · 30 responses</a>
+<a href="mailto:hyeons311@naver.com?subject=RAISE%20paper%20request" class="inline-link"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><rect x="2" y="4.5" width="20" height="15" rx="2.2"/><path d="m3 6 9 7 9-7"/></svg>Request paper</a></div>
+<h2>One answer, five criteria</h2>
+<p>Select a criterion to see which part of this example supports the assessment.</p>
+<div class="demo" id="ans"><blockquote><span data-axis="1 5">Liquidity problems at overseas banks</span> could cause <span data-axis="1 5">foreign investors to pull out</span>, <span data-axis="3 5">hurting domestic bank stocks</span>. But local banks have <span data-axis="2 3 4 5" class="lit">little direct exposure and strong capital reserves</span>. <span data-axis="4 5" class="lit">So I would reduce my position without selling all my shares.</span></blockquote><div class="axes" role="group" aria-label="Scoring criteria"><button type="button" data-id="1" aria-pressed="false" data-hint="The response identifies two key facts, a liquidity problem and the risk of capital outflows.">Key facts</button><button type="button" data-id="2" aria-pressed="false" data-hint="The writer explains why limited exposure and strong capital reserves might cushion the impact.">Interpretation</button><button type="button" data-id="3" aria-pressed="false" data-hint="The writer weighs a possible fall in bank stocks against factors that could limit losses.">Risk</button><button type="button" data-id="4" aria-pressed="true" data-hint="The writer expects a limited impact. Reducing the position while keeping some shares is consistent with that view.">Action fit</button><button type="button" data-id="5" aria-pressed="false" data-hint="The response connects the event to its possible effects, weighs the evidence and explains the final choice.">Logic</button></div><p class="hint" id="note" aria-live="polite">The writer expects a limited impact. Reducing the position while keeping some shares is consistent with that view.</p></div><p class="small">An illustrative answer written for this demonstration.</p><h2>Comparison with human ratings</h2>
+<p>I designed the rubric and implemented the rule-based scoring engine. We compared its scores with ratings from two people on 90 controlled responses to a single scenario. Reviewers identified the relevant factors in each response before scoring.</p>
+<figure><div class="chart" id="bars"><span>M1 · Key facts</span><i aria-hidden="true"><b style="width:94.8%"></b></i><strong>0.948</strong><span>M2 · Interpretation</span><i aria-hidden="true"><b style="width:91.0%"></b></i><strong>0.910</strong><span>M3 · Risk</span><i aria-hidden="true"><b style="width:91.7%"></b></i><strong>0.917</strong><span>M4 · Action fit</span><i aria-hidden="true"><b class="low" style="width:41.0%"></b></i><strong>0.410</strong><span>M5 · Logic</span><i aria-hidden="true"><b style="width:81.5%"></b></i><strong>0.815</strong><span>Final score</span><i aria-hidden="true"><b style="width:91.5%"></b></i><strong>0.915</strong></div><figcaption>Spearman rank correlation with human scores. Larger values indicate closer agreement in ranking.</figcaption></figure><h2>Where the rules struggled</h2>
+<p>Some respondents recognized the downside and still chose to buy because they thought the market had already priced in the risk. The engine penalized these responses more heavily than the human raters did.</p>
+<p>Revising the event-impact rules raised the rank correlation for action fit (M4) from 0.255 to 0.410. At the same time, the final score’s mean absolute error rose from 0.356 to 0.389 points on a five-point scale.</p>
+<p>The study leaves two questions open. Can the factors be extracted automatically, and will the rules transfer to other scenarios? The linked code is an earlier prototype tested on 30 responses.</p>
+
+<div class="next"><a href="publications.html">All publications</a><a href="causal.html">Follow-up study · Causal paths</a></div></article>
+</main>
+<footer id="contact"><div class="wrap"><span>© Hyunwoo Lee</span><div><a href="mailto:hyeons311@naver.com">hyeons311@naver.com</a><a href="https://github.com/stakewant">GitHub</a></div></div></footer>
+</body></html>

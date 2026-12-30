@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predicting the next action of an AI agent · Hyunwoo Lee</title>
+<meta name="description" content="Given a multilingual log of earlier steps, our task was to predict which of 14 actions an agent would take next.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Predicting the next action of an AI agent · Hyunwoo Lee">
+<meta property="og:description" content="Given a multilingual log of earlier steps, our task was to predict which of 14 actions an agent would take next.">
+<link rel="alternate" hreflang="en" href="agent.html">
+<link rel="alternate" hreflang="ko" href="ko/agent.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a href="index.html" class="brand" aria-label="Hyunwoo Lee, home"><svg viewBox="0 0 80 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round"><path d="M4 26C5 17 25 1 22 11C19 21 11 34 10 41M5 33C18 21 34 18 42 18M45 7C42 10 26 34 27 40C28 43 35 36 40 31M36 36C52 26 67 9 63 6C58 2 43 24 42 37C43 42 65 30 76 34"/></svg></a>
+<nav aria-label="Main"><a href="index.html">Home</a>
+<a href="research.html">Research</a>
+<a href="publications.html">Publications</a>
+<a href="projects.html" aria-current="true">Projects</a>
+</nav>
+<div class="lang" role="group" aria-label="Language"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span aria-current="true">EN</span><span class="sep" aria-hidden="true">/</span><a href="ko/agent.html" hreflang="ko" lang="ko">한국어</a></div>
+</div></header>
+<main class="wrap" id="main">
+<article class="detail"><div class="trail"><a href="projects.html">Projects</a><span aria-hidden="true">/</span><span>DACON · 2026 · Team of five</span></div><h1>Predicting the next action of an AI agent</h1><p class="lede">Given a multilingual log of earlier steps, our task was to predict which of 14 actions an agent would take next.</p>
+<h2>Where the model hesitated</h2>
+<p>Our team compared text classifiers and language models. I fine-tuned Qwen2.5-Coder-0.5B with LoRA and examined errors between similar actions, such as reading a file, listing a directory and searching its contents.</p>
+<p>Repeated steps in one session can make validation too easy. We grouped examples by session in five-fold validation and compared out-of-fold predictions. I also examined the gap between the top two prediction scores.</p>
+<h2>Team result</h2>
+<p>Our final submission placed 48th with a private macro-F1 of 0.789. This measured how well we could predict a recorded action. Whether that action was correct would require a separate evaluation.</p>
+
+<div class="next"><a href="projects.html">All projects</a><a href="research.html">Research interests</a></div></article>
+</main>
+<footer id="contact"><div class="wrap"><span>© Hyunwoo Lee</span><div><a href="mailto:hyeons311@naver.com">hyeons311@naver.com</a><a href="https://github.com/stakewant">GitHub</a></div></div></footer>
+</body></html>

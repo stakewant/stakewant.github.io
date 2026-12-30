@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAISE: Rational-Aware Investment Scoring and Evaluation · 이현우</title>
+<meta name="description" content="수익을 낸 투자도 근거가 빈약할 수 있습니다. RAISE는 투자자가 판단 당시 주어진 정보로 자신의 선택을 어떻게 설명하는지 평가합니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RAISE: Rational-Aware Investment Scoring and Evaluation · 이현우">
+<meta property="og:description" content="수익을 낸 투자도 근거가 빈약할 수 있습니다. RAISE는 투자자가 판단 당시 주어진 정보로 자신의 선택을 어떻게 설명하는지 평가합니다.">
+<link rel="alternate" hreflang="en" href="../raise.html">
+<link rel="alternate" hreflang="ko" href="../ko/raise.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script defer src="../assets/criteria.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+<header><div class="wrap">
+<a href="index.html" class="brand" aria-label="이현우 홈"><svg viewBox="0 0 80 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round"><path d="M4 26C5 17 25 1 22 11C19 21 11 34 10 41M5 33C18 21 34 18 42 18M45 7C42 10 26 34 27 40C28 43 35 36 40 31M36 36C52 26 67 9 63 6C58 2 43 24 42 37C43 42 65 30 76 34"/></svg></a>
+<nav aria-label="주 메뉴"><a href="index.html">홈</a>
+<a href="research.html">연구</a>
+<a href="publications.html" aria-current="true">논문</a>
+<a href="projects.html">프로젝트</a>
+</nav>
+<div class="lang" role="group" aria-label="언어"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><a href="../raise.html" lang="en" hreflang="en">EN</a><span aria-hidden="true" class="sep">/</span><span aria-current="true">한국어</span></div>
+</div></header>
+<main class="wrap" id="main">
+<article class="detail"><div class="trail"><a href="publications.html">논문</a><span aria-hidden="true">/</span><span>PlatCon 2026 · Best Paper Award</span></div><h1>RAISE: Rational-Aware Investment Scoring and Evaluation</h1><p class="lede">수익을 낸 투자도 근거가 빈약할 수 있습니다. RAISE는 투자자가 판단 당시 주어진 정보로 자신의 선택을 어떻게 설명하는지 평가합니다.</p><p class="byline"><b>HyunWoo Lee</b>, JungWoo Yun, HongKyung Kim, SungJun Joo, HyunWoo Cho, Jabin Yun, Chae Whan Lim</p><div class="source-links"><a href="https://github.com/stakewant/investment-eval-research" class="inline-link"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-3-15-4 18"/></svg>초기 코드 · 응답 30개</a>
+<a href="mailto:hyeons311@naver.com?subject=RAISE%20paper%20request" class="inline-link"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><rect x="2" y="4.5" width="20" height="15" rx="2.2"/><path d="m3 6 9 7 9-7"/></svg>논문 요청</a></div>
+<h2>하나의 답안과 다섯 가지 기준</h2>
+<p>기준을 선택하면 예시 답안에서 평가에 쓰이는 부분이 강조됩니다.</p>
+<div class="demo" id="ans"><blockquote><span data-axis="1 5">해외 은행의 유동성 문제</span>로 <span data-axis="1 5">외국인 자금</span>이 빠지면 <span data-axis="3 5">국내 은행주도 흔들릴 수 있다</span>. 다만 국내 은행은 <span data-axis="2 3 4 5" class="lit">직접 노출이 적고 자본비율도 충분하다</span>. <span data-axis="4 5" class="lit">그래서 전량 매도하지 않고 비중만 일부 줄이겠다.</span></blockquote><div class="axes" role="group" aria-label="평가 기준"><button type="button" data-id="1" aria-pressed="false" data-hint="해외 은행의 유동성 문제와 외국인 자금 유출 가능성을 짚었습니다.">핵심 정보 식별</button><button type="button" data-id="2" aria-pressed="false" data-hint="직접 노출이 적고 자본이 충분하다는 사실을 충격을 줄이는 요인으로 해석했습니다.">정보 해석</button><button type="button" data-id="3" aria-pressed="false" data-hint="국내 은행주가 하락할 가능성과 위험을 줄이는 요인을 함께 고려했습니다.">위험 인식</button><button type="button" data-id="4" aria-pressed="true" data-hint="위험이 있지만 영향은 제한적이라고 봤습니다. 전량을 팔지 않고 비중만 줄이는 선택은 그 근거와 맞습니다.">행동 정합성</button><button type="button" data-id="5" aria-pressed="false" data-hint="사건과 파급 효과를 연결하고 위험을 낮추는 근거를 고려해 최종 행동을 설명했습니다.">논리적 일관성</button></div><p class="hint" id="note" aria-live="polite">위험이 있지만 영향은 제한적이라고 봤습니다. 전량을 팔지 않고 비중만 줄이는 선택은 그 근거와 맞습니다.</p></div><p class="small">평가 원리를 설명하기 위해 만든 예시입니다.</p><h2>사람 평가와의 비교</h2>
+<p>평가 기준을 설계하고 규칙 기반 엔진을 구현했습니다. 한 시나리오에 대한 통제 응답 90개에서 사람이 확인한 요인을 입력하고, 엔진의 점수와 평가자 두 명의 점수를 비교했습니다.</p>
+<figure><div class="chart" id="bars"><span>M1 · 핵심 정보 식별</span><i aria-hidden="true"><b style="width:94.8%"></b></i><strong>0.948</strong><span>M2 · 정보 해석</span><i aria-hidden="true"><b style="width:91.0%"></b></i><strong>0.910</strong><span>M3 · 위험 인식</span><i aria-hidden="true"><b style="width:91.7%"></b></i><strong>0.917</strong><span>M4 · 행동 정합성</span><i aria-hidden="true"><b class="low" style="width:41.0%"></b></i><strong>0.410</strong><span>M5 · 논리적 일관성</span><i aria-hidden="true"><b style="width:81.5%"></b></i><strong>0.815</strong><span>최종 점수</span><i aria-hidden="true"><b style="width:91.5%"></b></i><strong>0.915</strong></div><figcaption>각 평가축과 최종 점수의 스피어만 순위 상관계수입니다. 1에 가까울수록 사람이 매긴 순서와 비슷합니다.</figcaption></figure><h2>규칙이 놓친 사례</h2>
+<p>일부 응답자는 위험을 인지하면서도 이미 가격에 반영됐다고 보고 매수했습니다. 사람은 그 판단을 받아들였지만 엔진은 큰 폭으로 감점했습니다.</p>
+<p>사건의 영향을 처리하는 규칙을 보완하자 행동 정합성(M4)의 상관계수는 0.255에서 0.410으로 올랐습니다. 동시에 5점 척도 최종 점수의 평균 절대오차는 0.356점에서 0.389점으로 늘었습니다.</p>
+<p>판단 요인을 자동으로 추출하는 방법과 다른 시나리오에서도 같은 기준이 통하는지는 더 검증해야 합니다. 공개 코드는 응답 30개로 실험한 논문 이전 버전입니다.</p>
+
+<div class="next"><a href="publications.html">논문 전체 보기</a><a href="causal.html">후속 연구 · 인과 경로 평가</a></div></article>
+</main>
+<footer id="contact"><div class="wrap"><span>© 이현우</span><div><a href="mailto:hyeons311@naver.com">hyeons311@naver.com</a><a href="https://github.com/stakewant">GitHub</a></div></div></footer>
+</body></html>
