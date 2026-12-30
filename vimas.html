@@ -13,6 +13,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
 
+<script defer src="assets/terrain.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -32,8 +33,9 @@
 <p>I built the editor, route processing and pre-upload checks, and integrated them with MAVLink. The inputs include lines drawn on a map, contours from an image, three orthogonal sketches and silhouettes of a 3D model.</p>
 <figure><a href="assets/vimas-map.jpg"><img src="assets/vimas-map.jpg" alt="Red markers showing a series of editable waypoints"></a><figcaption>An editable route in the map view. <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></figcaption></figure><p>The pipeline removes duplicates, simplifies the outline with the Ramer–Douglas–Peucker algorithm and resamples the path. It then converts local east, north and up coordinates into geographic waypoints.</p>
 <figure><a href="assets/vimas-sketch.jpg"><img src="assets/vimas-sketch.jpg" alt="Synchronized XY, XZ and YZ sketches in VIMAS"></a><figcaption>The top, front and side views describe one 3D path.</figcaption></figure><h2>Before upload</h2>
+<figure class="terrain-figure"><svg id="terrain" viewBox="0 0 510 358" role="img" aria-label="Six waypoints above a simulated surface"></svg><figcaption>The dashed lines show the height of each waypoint above a simulated surface. The route is illustrative.</figcaption></figure>
 <p>The editor checks waypoint count, coordinates, altitude, path length, segment altitude changes and climb angles. A route that violates a constraint stays out of the upload queue so the operator can edit it.</p>
-<p>I tested the software using ArduPilot’s software-in-the-loop simulator. Physical flight tests remain outside the scope of this work. The home page diagram illustrates the idea with a synthetic surface.</p>
+<p>I tested the software using ArduPilot’s software-in-the-loop simulator. Physical flight tests remain outside the scope of this work.</p>
 
 <div class="next"><a href="publications.html">All publications</a><a href="research.html">Research interests</a></div></article>
 </main>
